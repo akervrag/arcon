@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Arcon</AssemblyName>
+    <RootNamespace>Arcon</RootNamespace>
+    <ApplicationIcon>Assets\arcon.ico</ApplicationIcon>
+
+    <Product>Arcon</Product>
+    <Authors>akervrag</Authors>
+    <Company>akervrag</Company>
+    <Copyright>Copyright (c) 2026 akervrag</Copyright>
+    <Description>Arcon: управление сетевым доступом приложений</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- В WPF-проектах System.IO не подключается неявно -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\arcon.ico" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+
+</Project>
